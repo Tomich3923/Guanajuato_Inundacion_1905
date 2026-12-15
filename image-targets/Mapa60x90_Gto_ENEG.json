@@ -1,0 +1,24 @@
+{
+  "imagePath": "image-targets/Mapa60x90_Gto_ENEG_luminance.png",
+  "resources": {
+    "originalImage": "Mapa60x90_Gto_ENEG_original.png",
+    "croppedImage": "Mapa60x90_Gto_ENEG_cropped.png",
+    "thumbnailImage": "Mapa60x90_Gto_ENEG_thumbnail.png",
+    "luminanceImage": "Mapa60x90_Gto_ENEG_luminance.png"
+  },
+  "name": "Mapa60x90_Gto_ENEG",
+  "type": "PLANAR",
+  "properties": {
+    "top": 110,
+    "left": 0,
+    "width": 1333,
+    "height": 1777,
+    "isRotated": true,
+    "originalWidth": 1333,
+    "originalHeight": 2000
+  },
+  "loadAutomatically": true,
+  "created": 1758610863435,
+  "updated": 1796806024402,
+  "metadata": null
+}
